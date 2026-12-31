@@ -3,6 +3,11 @@
 Les affiches du ZIP donnent le **vocabulaire et les phrases**, mais pas
 l'audio, la correction orale ni la grammaire systématique.
 Voici les compléments gratuits les plus utiles, classés par besoin.
+
+> **Décision de l'apprenant (module [13](13-scyforge-methode-et-preuve.md))** :
+> ni Anki, ni NotebookLM. Le moteur d'apprentissage est **SCYForge**
+> (construit par ses soins). Les sites ci-dessous sont des **sources de
+> corpus à ingérer** dans SCYForge — pas des outils de révision concurrents.
 Les prix et offres « gratuites » des applications évoluent : vérifiez
 sur le site de l'éditeur avant de vous inscrire.
 
@@ -29,16 +34,19 @@ sur le site de l'éditeur avant de vous inscrire.
 transcription → réécoutez sans texte. Puis pratiquez le *shadowing*
 (§12.4).
 
-## 12.3 Vocabulaire avec répétition espacée (flashcards)
+## 12.3 Rétention : APEX/FSRS (SCYForge) — aucun outil externe
 
-| Outil | Lien | Remarques |
-|---|---|---|
-| Anki | https://apps.ankiweb.net | Gratuit sur ordinateur, Android et web ; vous créez vos cartes à partir des modules 01–10, ou téléchargez des paquets partagés (ex. *Oxford 3000*, *4000 Essential English Words*) |
-| Quizlet | https://quizlet.com | Nombreux jeux de cartes existants ; le mode d'apprentissage gratuit est limité |
-| Memrise | https://www.memrise.com | Vocabulaire en courtes vidéos de locuteurs natifs |
+La révision espacée est assurée par **APEX**, le scheduler FSRS 5.0 de
+SCYForge (cartes B01–B10, score SMI, gate de stabilité avant ARENA) :
+voir le module [13](13-scyforge-methode-et-preuve.md) pour la
+correspondance complète, et le module
+[11](11-exercices-revision-auto-evaluation.md) pour le format des cartes.
 
-Le module [11](11-exercices-revision-auto-evaluation.md) explique
-comment transformer chaque tableau FR ↔ EN en cartes Anki.
+| Composant SCYForge | Référence dans le dépôt |
+|---|---|
+| APEX / FSRS + SMI Calculator | `minddoc/s05_apex_retention_system/` |
+| STUDENT-AI Teach-Back (diagnostic sémantique/logique) | `minddoc/s05_apex_retention_system/student_ai_teach_back/` |
+| ARENA vocale (application pratique du SMI) | `minddoc/s03_ascent_pipeline_agents/ag11_arena/` + spec LiveKit |
 
 ## 12.4 Prononciation
 
@@ -85,7 +93,7 @@ les *phrasal verbs* (module 07).
 | Jour | Complément (15–20 min) | En lien avec |
 |---|---|---|
 | Lundi | 1 épisode VOA ou ELLLO niveau A1–A2 + shadowing | Modules 01–02 |
-| Mardi | Duolingo (1 leçon) + 10 cartes Anki | Modules 01, 04 |
+| Mardi | Révision APEX (cartes des modules 01 et 04) + 1 leçon Duolingo si envie | Modules 01, 04 |
 | Mercredi | Exercices British Council A1/A2 (écoute) | Modules 05, 08 |
 | Jeudi | 1 *6 Minute English* BBC + transcription | Modules 02, 03 |
 | Vendredi | Exercices Perfect English Grammar sur le point de grammaire de la semaine | Modules 06–07 |

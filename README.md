@@ -8,7 +8,8 @@ l'anglais (reçues via WhatsApp) en **éléments d'apprentissage exploitables** 
 2. tout le contenu a été **transcrit en Markdown** dans le dossier
    [`apprentissage/`](apprentissage/), organisé en modules par thème et par niveau ;
 3. des **compléments Internet gratuits** (cours, écoute, prononciation,
-   flashcards, échanges linguistiques) sont référencés dans le module 12.
+   échanges linguistiques) sont référencés dans le module 12 ; le moteur
+   d'apprentissage lui-même est **SCYForge** (module 13).
 
 ## Commencer ici
 
@@ -31,7 +32,8 @@ plan sur 12 semaines de A1 vers A2).
 | [09 — Relations et vie sociale](apprentissage/09-relations-vie-sociale.md) | Prendre son temps, compliments, vœux |
 | [10 — Proverbes](apprentissage/10-proverbes.md) | 10 proverbes FR ↔ EN |
 | [11 — Exercices et auto-évaluation](apprentissage/11-exercices-revision-auto-evaluation.md) | Flashcards, quiz de révision, grille CECR |
-| [12 — Ressources en ligne](apprentissage/12-ressources-en-ligne.md) | Compléments gratuits : BBC, British Council, VOA, Anki, Tandem… |
+| [12 — Ressources en ligne](apprentissage/12-ressources-en-ligne.md) | Compléments gratuits (sources de corpus) : BBC, British Council, VOA, Tandem… |
+| [13 — SCYForge : méthode et preuve](apprentissage/13-scyforge-methode-et-preuve.md) | Votre logiciel sur mesure comme moteur (APEX, ARENA vocale, Teach-Back) + protocole de preuve sur 28 jours |
 
 ## Annexes
 
@@ -60,5 +62,5 @@ plan sur 12 semaines de A1 vers A2).
 │   ├── 09-relations-vie-sociale/
 │   ├── 10-proverbes/
 │   └── 11-hors-anglais-apprendre-le-francais/    # 2 fichiers sur le français
-└── apprentissage/                                 # modules Markdown (01 → 12 + annexes)
+└── apprentissage/                                 # modules Markdown (00 → 13 + annexes)
 ```

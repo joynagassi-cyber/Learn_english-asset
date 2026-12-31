@@ -23,6 +23,7 @@ Vos ressources couvrent surtout :
 | Conversation (travail, santé, repas, téléphone…) | A1–B1 | [08](08-conversation-vie-quotidienne.md) |
 | Relations sociales, compliments, vœux | A2 | [09](09-relations-vie-sociale.md) |
 | Proverbes | B1 | [10](10-proverbes.md) |
+| Moteur sur mesure + preuve (SCYForge) | A1→B1 | [13](13-scyforge-methode-et-preuve.md) |
 
 **Ce qui manque dans le ZIP** (à compléter avec le module 12) :
 la prononciation réelle (API/IPA et audio), l'écoute (listening),
@@ -42,7 +43,7 @@ futur), et la pratique orale avec correction.
 
 | Bloc | Durée | Activité | Outil |
 |---|---|---|---|
-| Révision | 10 min | Flashcards (répétition espacée) des phrases de la veille | Anki / Quizlet — voir module [11](11-exercices-revision-auto-evaluation.md) |
+| Révision | 10 min | Cartes (répétition espacée) des phrases de la veille | **APEX/FSRS de SCYForge** (module s05) — voir modules [11](11-exercices-revision-auto-evaluation.md) et [13](13-scyforge-methode-et-preuve.md) |
 | Nouveautés | 10 min | 8 à 10 phrases du module en cours, lues à voix haute | Modules 01–10 |
 | Écoute + imitation (*shadowing*) | 10 min | Écouter une phrase/audio, répéter en même temps, puis seul | Vidéos du dossier `ressources/01-phrases-de-base/`, BBC Learning English |
 | Production | 5–10 min | Écrire 3 phrases sur votre journée en utilisant les nouveautés | Carnet ou fichier `mon-journal.md` à créer |
@@ -64,7 +65,7 @@ futur), et la pratique orale avec correction.
 1. **Lis** le tableau FR ↔ EN une première fois.
 2. **Écoute/répète** : les vidéos de `ressources/01-phrases-de-base/`
    lisent les phrases à voix haute — imitez-les (technique du *shadowing*).
-3. **Crée tes flashcards** : 1 carte = 1 phrase (recto FR, verso EN +
+3. **Crée tes cartes APEX** (SCYForge, pas d'Anki) : 1 carte = 1 phrase (recto FR, verso EN +
    exemple). N'ajoute que les phrases que tu comprends vraiment.
 4. **Fais le mini-exercice** en fin de module, sans regarder les réponses.
 5. **Réutilise** les phrases dans ton journal quotidien (bloc « Production »).

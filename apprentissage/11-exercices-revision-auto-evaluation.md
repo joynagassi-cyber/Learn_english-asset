@@ -5,11 +5,14 @@ un quiz de révision générale tiré des modules 01–10,
 et une grille pour situer votre niveau selon le CECR
 (Cadre européen commun de référence pour les langues).
 
-## 11.1 Transformer les modules en flashcards (répétition espacée)
+## 11.1 Transformer les modules en cartes APEX (répétition espacée SCYForge)
 
 La mémoire retient mieux quand on se teste à intervalles croissants.
-C'est le principe d'**Anki** (gratuit sur ordinateur et Android) ou
-de **Quizlet** — voir le module [12](12-ressources-en-ligne.md).
+C'est le principe du scheduler **APEX/FSRS de SCYForge**
+(`minddoc/s05_apex_retention_system/` du dépôt SCYForge) :
+votre propre moteur de répétition espacée — pas d'Anki.
+La méthode complète et le protocole de preuve sont dans le
+module [13](13-scyforge-methode-et-preuve.md).
 
 Format de carte conseillé (une phrase par carte) :
 
