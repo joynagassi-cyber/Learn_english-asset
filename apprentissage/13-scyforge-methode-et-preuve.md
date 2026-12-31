@@ -2,7 +2,7 @@
 
 > **Décision actée** : pas d'Anki, pas de NotebookLM. Le logiciel
 > d'apprentissage utilisé sera **SCYForge** (dépôt
-> `joynagassi-cyber/SCYForge`, lu intégralement pour ce module),
+> `joynagassi-cyber/SCYForge`, analysé pour ce module : Constitution, Vision, specs `minddoc/` s00–s14, code `backend_rs`/`backend_ts`/`frontend_react` et `packs/cyber`),
 > construit par vos soins. L'objectif n'est pas seulement d'apprendre
 > l'anglais : c'est d'avoir une **preuve concrète, sur vous-même**,
 > que la méthode incarnée dans SCYForge fonctionne réellement —
